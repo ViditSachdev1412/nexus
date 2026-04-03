@@ -1,0 +1,30 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.map
+
+# Debug artifacts
+nexus_debug.log
+*.log
+
+# Warning logs (internal build process artifacts)
+warn_full.txt
+warn_final.txt
+build_check.txt
+build_errors.txt
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
